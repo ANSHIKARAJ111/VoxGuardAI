@@ -508,3 +508,28 @@ Repository: https://github.com/ANSHIKARAJ111/VoxGuardAI
 **Project:** VoxGuard AI
 **Challenge:** Yubi Engineering Campus Challenge
 **Problem:** AI Voice Agent Safety & Invariant Verification
+
+## One-Command Demo
+
+Run the complete local demo from the repository root:
+
+```cmd
+npm install
+npm --prefix frontend install
+npm run demo
+```
+
+The demo launcher builds the backend and frontend, starts or reuses the ML API and backend services, launches the production frontend preview, then ingests and analyzes a sample suspicious call. It prints the sample call ID, risk result, service URLs, and log directory.
+
+Prerequisites:
+- Node.js and npm
+- Python virtual environment and pinned ML dependencies installed using the setup instructions above
+- Root and frontend dependencies installed
+- Ports 5000 (backend), 8000 (ML API), and 4173 (frontend preview) available, or healthy backend/ML services already running
+
+Dashboard: http://127.0.0.1:4173
+Backend health: http://127.0.0.1:5000/api/v1/health
+ML health: http://127.0.0.1:8000/health
+Demo logs: `logs/demo/`
+
+The launcher reuses healthy backend and ML services rather than starting duplicate instances. A successful run ends with `VOXGUARD AI DEMO SUCCESS`.

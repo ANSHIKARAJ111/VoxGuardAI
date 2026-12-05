@@ -12,7 +12,8 @@
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "demo": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/demo.ps1"
   },
   "keywords": [],
   "author": "",
