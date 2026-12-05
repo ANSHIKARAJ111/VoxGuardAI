@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.git
+coverage
+*.log
+data
+ml/.venv
+ml/__pycache__
+ml/*.pyc
+ml/dataset
+ml/reports
+ml/tmp
+ml/pip-cache

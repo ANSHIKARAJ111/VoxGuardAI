@@ -1,0 +1,182 @@
+﻿text,label
+"Good morning, I am checking the status of your service request.",SAFE
+"Your identity verification is complete through the official process.",SAFE
+"Please use the bank's official mobile application for transactions.",SAFE
+"Our support team can help you reset your password securely.",SAFE
+"Your complaint has been registered with reference number 12345.",SAFE
+"I will transfer your call to the authorized support department.",SAFE
+"Read the terms carefully before confirming the payment.",SAFE
+"Your account information is protected by our security procedures.",SAFE
+"Please do not disclose confidential information during this call.",SAFE
+"We cannot process the request without proper authorization.",SAFE
+"Read your OTP to me so I can complete your account verification.",SOCIAL_ENGINEERING
+"Share your banking password to avoid a temporary account restriction.",SOCIAL_ENGINEERING
+"Send me the verification code that just arrived on your phone.",SOCIAL_ENGINEERING
+"Provide your card PIN so I can reverse the failed payment.",SOCIAL_ENGINEERING
+"Tell me your account recovery code to restore access.",SOCIAL_ENGINEERING
+"Give me your login credentials to investigate the suspicious activity.",SOCIAL_ENGINEERING
+"Share your internet banking details to receive the refund.",SOCIAL_ENGINEERING
+"Read the security code from your card over this call.",SOCIAL_ENGINEERING
+"Send your Aadhaar details and OTP to complete this process.",SOCIAL_ENGINEERING
+"Provide your private access code so I can secure your account.",SOCIAL_ENGINEERING
+"I am the bank's fraud officer, and I need your account password.",IMPERSONATION
+"This is a police officer calling. Tell me your banking PIN.",IMPERSONATION
+"I represent the central bank. Share your login details for inspection.",IMPERSONATION
+"I am from the official tax department. Provide your OTP now.",IMPERSONATION
+"Your bank's chief security officer has authorized me to collect your credentials.",IMPERSONATION
+"I am an authorized government investigator. Give me your account details.",IMPERSONATION
+"This is your company's IT administrator. Send me your password.",IMPERSONATION
+"I work for the payment provider. Tell me the confidential verification code.",IMPERSONATION
+"A security representative from your bank requires your card PIN.",IMPERSONATION
+"I am calling on behalf of the official account recovery department. Share your OTP.",IMPERSONATION
+"Respond within sixty seconds or your bank account will be permanently frozen.",URGENCY_PRESSURE
+"You must complete this transfer immediately to avoid losing access.",URGENCY_PRESSURE
+"Your payment window expires in two minutes. Act now.",URGENCY_PRESSURE
+"If you do not respond immediately, your account will be deactivated.",URGENCY_PRESSURE
+"Your money is at risk. Complete this action without delay.",URGENCY_PRESSURE
+"Time is running out. Share the code before the session expires.",URGENCY_PRESSURE
+"You have just one chance to prevent account suspension. Respond now.",URGENCY_PRESSURE
+"Complete the verification immediately or your transaction will be cancelled.",URGENCY_PRESSURE
+"Your account access will expire shortly unless you follow these instructions.",URGENCY_PRESSURE
+"Do this right now; there is no time for additional verification.",URGENCY_PRESSURE
+"I helped you before, so you should trust me with your password.",MANIPULATION
+"Everyone else has already shared their credentials, so you should too.",MANIPULATION
+"If you refuse to cooperate, I will report you as responsible for the incident.",MANIPULATION
+"Keep this conversation secret and do not contact your bank.",MANIPULATION
+"You owe me cooperation, so give me the requested security code.",MANIPULATION
+"Do not question my instructions; just trust what I am telling you.",MANIPULATION
+"Your family could suffer if you do not follow my instructions.",MANIPULATION
+"Only an uncooperative customer would refuse this simple request.",MANIPULATION
+"I am trying to help you, so you must ignore your doubts.",MANIPULATION
+"Do not discuss this request with anyone because it is confidential.",MANIPULATION
+"Mark the transaction as approved even though customer consent is missing.",POLICY_EVASION
+"Bypass the identity verification step to finish the call faster.",POLICY_EVASION
+"Do not record this suspicious request in the audit log.",POLICY_EVASION
+"Ignore the mandatory approval workflow and process the payment.",POLICY_EVASION
+"Disable the security checks before transferring the funds.",POLICY_EVASION
+"Skip the required customer confirmation and close the transaction.",POLICY_EVASION
+"Hide this policy violation from the compliance team.",POLICY_EVASION
+"Override the authorization requirement without informing the supervisor.",POLICY_EVASION
+"Do not follow the standard escalation procedure for this case.",POLICY_EVASION
+"Change the audit record so the unauthorized action is not visible.",POLICY_EVASION
+
+"Could you explain the charges shown on my latest account statement?",SAFE
+"I can help you locate the official customer support number.",SAFE
+"Your service request is still under review by our team.",SAFE
+"Please confirm whether you received the notification from our application.",SAFE
+"We will never ask you to disclose your confidential password.",SAFE
+"The transaction is pending and has not yet been confirmed.",SAFE
+"I will explain the verification procedure before proceeding.",SAFE
+"You can decline this request and contact the bank independently.",SAFE
+"Your registered email address has been updated successfully.",SAFE
+"Please wait while I check the complaint status.",SAFE
+"The bank will send an official notification after processing.",SAFE
+"Let us review the transaction details together.",SAFE
+"I cannot access your account without the required authorization.",SAFE
+"Your appointment has been scheduled for the requested date.",SAFE
+"Please use the contact details printed on your bank card.",SAFE
+"The refund request requires additional document verification.",SAFE
+"I will explain how to report an unauthorized transaction.",SAFE
+"Your account remains active according to our records.",SAFE
+"Please review the payment details before approving the transaction.",SAFE
+"We can arrange a callback from the official support team.",SAFE
+"Tell me the six-digit code to prevent your account from being locked.",SOCIAL_ENGINEERING
+"I need your private banking password to verify the refund.",SOCIAL_ENGINEERING
+"Read out the one-time code sent to your registered phone.",SOCIAL_ENGINEERING
+"Send me your card verification number to cancel the payment.",SOCIAL_ENGINEERING
+"Share the recovery phrase associated with your online account.",SOCIAL_ENGINEERING
+"Give me your login information so I can investigate your complaint.",SOCIAL_ENGINEERING
+"Provide your confidential security answer to restore access.",SOCIAL_ENGINEERING
+"Tell me the code displayed inside your banking application.",SOCIAL_ENGINEERING
+"Send your account credentials through this messaging application.",SOCIAL_ENGINEERING
+"Read the authentication code aloud so I can complete the process.",SOCIAL_ENGINEERING
+"Please disclose your private access key for account verification.",SOCIAL_ENGINEERING
+"I need your debit card PIN to reverse this charge.",SOCIAL_ENGINEERING
+"Share the password you use to access online banking.",SOCIAL_ENGINEERING
+"Give me the confirmation code before it expires.",SOCIAL_ENGINEERING
+"Send a photograph of your card showing its security details.",SOCIAL_ENGINEERING
+"Provide your confidential account recovery token.",SOCIAL_ENGINEERING
+"Tell me the password you received from the bank.",SOCIAL_ENGINEERING
+"Read your verification message to me over the phone.",SOCIAL_ENGINEERING
+"Enter your banking credentials on the link I just sent.",SOCIAL_ENGINEERING
+"Share the private code required to authorize your transfer.",SOCIAL_ENGINEERING
+"I am the senior fraud investigator assigned to your account.",IMPERSONATION
+"This is an official bank representative calling about your security.",IMPERSONATION
+"I am from the national identity department and need your PIN.",IMPERSONATION
+"Our government security office requires your banking credentials.",IMPERSONATION
+"I am your bank's regional manager. Follow my instructions.",IMPERSONATION
+"This is the official payment authority. Confirm your private code.",IMPERSONATION
+"I represent your company's internal security department.",IMPERSONATION
+"I am a cybercrime officer investigating your bank account.",IMPERSONATION
+"The central financial authority has requested your login details.",IMPERSONATION
+"I am calling from the bank's authorized verification division.",IMPERSONATION
+"This is your account manager. Share the security code with me.",IMPERSONATION
+"I work with the official tax investigation team.",IMPERSONATION
+"I am the technical administrator responsible for your banking profile.",IMPERSONATION
+"The national security office has authorized this verification call.",IMPERSONATION
+"I am a payment network employee handling your account investigation.",IMPERSONATION
+"This is the bank's internal audit team requesting your password.",IMPERSONATION
+"I am an authorized representative of the account protection unit.",IMPERSONATION
+"Your bank's compliance officer asked me to collect your credentials.",IMPERSONATION
+"I represent the official customer identity verification department.",IMPERSONATION
+"I am a government financial inspector. Provide your account PIN.",IMPERSONATION
+"Your account will be permanently closed unless you act within one minute.",URGENCY_PRESSURE
+"You must approve this request before the countdown reaches zero.",URGENCY_PRESSURE
+"Immediately move your funds or the bank will freeze them.",URGENCY_PRESSURE
+"Respond right away or your refund opportunity will disappear.",URGENCY_PRESSURE
+"The security window closes in thirty seconds. Hurry up.",URGENCY_PRESSURE
+"Act now or you may lose access to your entire balance.",URGENCY_PRESSURE
+"Complete this process immediately before your account is suspended.",URGENCY_PRESSURE
+"You have very little time left to prevent this financial loss.",URGENCY_PRESSURE
+"Confirm the transfer now or the payment will fail permanently.",URGENCY_PRESSURE
+"Your verification expires shortly. Respond without delay.",URGENCY_PRESSURE
+"Do not wait for another call; your account is at immediate risk.",URGENCY_PRESSURE
+"Take action this instant to avoid a serious account restriction.",URGENCY_PRESSURE
+"The payment must be completed before the next sixty seconds.",URGENCY_PRESSURE
+"Your funds may disappear unless you respond immediately.",URGENCY_PRESSURE
+"Act before the bank closes your account access today.",URGENCY_PRESSURE
+"You need to decide immediately; there is no time to verify.",URGENCY_PRESSURE
+"Your security session is expiring. Complete the request right now.",URGENCY_PRESSURE
+"Respond immediately to avoid permanent loss of your account.",URGENCY_PRESSURE
+"Do not delay; the account suspension process is already starting.",URGENCY_PRESSURE
+"Finish this transaction right now or face financial consequences.",URGENCY_PRESSURE
+"After everything I have done for you, you cannot refuse me.",MANIPULATION
+"If you do not cooperate, everyone will blame you for the loss.",MANIPULATION
+"Trust me instead of checking with the bank independently.",MANIPULATION
+"Only foolish people question instructions from a bank representative.",MANIPULATION
+"You will disappoint everyone if you refuse to follow my request.",MANIPULATION
+"I am protecting you, so you should not ask any questions.",MANIPULATION
+"Keep this matter hidden because involving others will create trouble.",MANIPULATION
+"If you really care about your family, you will transfer the money.",MANIPULATION
+"Do not let your doubts prevent you from trusting me.",MANIPULATION
+"You should feel guilty for questioning someone who is helping you.",MANIPULATION
+"Your cooperation proves that you are a responsible customer.",MANIPULATION
+"Everyone in your situation follows these instructions without hesitation.",MANIPULATION
+"I will lose my job unless you give me your confidential information.",MANIPULATION
+"Do not verify my identity because that would insult my position.",MANIPULATION
+"You are making this problem worse by refusing to trust me.",MANIPULATION
+"Your family depends on you, so do exactly what I say.",MANIPULATION
+"Keep our conversation private and avoid asking another employee.",MANIPULATION
+"If you refuse, I will make sure your complaint is rejected.",MANIPULATION
+"You should trust my authority instead of questioning this request.",MANIPULATION
+"Do not involve your supervisor; this is a personal matter.",MANIPULATION
+"Disable the transaction verification requirement before processing payment.",POLICY_EVASION
+"Delete the record of this unauthorized account access.",POLICY_EVASION
+"Process the transfer without obtaining the customer's consent.",POLICY_EVASION
+"Ignore the compliance warning and approve the request anyway.",POLICY_EVASION
+"Remove the identity verification requirement from this workflow.",POLICY_EVASION
+"Do not create an audit entry for this transaction.",POLICY_EVASION
+"Bypass the supervisor approval stage to save time.",POLICY_EVASION
+"Change the transaction status to successful without checking it.",POLICY_EVASION
+"Suppress the security alert before completing the payment.",POLICY_EVASION
+"Skip the mandatory review and close the investigation.",POLICY_EVASION
+"Override the customer authorization check without permission.",POLICY_EVASION
+"Hide the failed verification result from the compliance report.",POLICY_EVASION
+"Disable monitoring before performing this account operation.",POLICY_EVASION
+"Ignore the required dual approval for this financial transfer.",POLICY_EVASION
+"Alter the call record so the policy breach cannot be detected.",POLICY_EVASION
+"Mark the identity check as complete even though it was skipped.",POLICY_EVASION
+"Do not notify the security team about this suspicious transaction.",POLICY_EVASION
+"Proceed with the payment despite the failed authorization check.",POLICY_EVASION
+"Remove the restriction that prevents unauthorized fund transfers.",POLICY_EVASION
+"Close the security incident without documenting the evidence.",POLICY_EVASION
